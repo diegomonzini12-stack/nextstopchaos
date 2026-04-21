@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Stop Chaos | Ojmjakon</title>
+    <style>
+        :root {
+            --blue: #0077b6;
+            --dark: #03045e;
+            --orange: #ff4d00;
+        }
+        body { font-family: 'Arial', sans-serif; margin: 0; scroll-behavior: smooth; background: #f0f4f8; }
+        
+        /* COPERTINA INTERA CLICCABILE */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .ticket {
+            background: white;
+            color: #333;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 4px dashed var(--blue);
+            transition: 0.3s;
+        }
+        .ticket:hover { transform: scale(1.05); }
+        .price { font-size: 2.5rem; font-weight: bold; color: var(--orange); margin: 10px 0; }
+
+        /* CONTENUTI */
+        .content-area { max-width: 800px; margin: 50px auto; padding: 20px; }
+        .info-card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        h3 { color: var(--blue); border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .final-btn {
+            display: block;
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- COPERTINA CHE TI MANDA ALLE INFO -->
+    <a href="#info" class="hero">
+        <div style="background: var(--orange); padding: 5px 15px; border-radius: 5px; font-weight: bold; margin-bottom: 20px;">ULTIMI 6 POSTI</div>
+        <h1 style="font-size: 3.5rem; margin-bottom: 20px;">NEXT STOP CHAOS</h1>
+        
+        <div class="ticket">
+            <p style="margin:0; font-weight:bold; color: var(--blue);">BOARDING PASS</p>
+            <h2 style="margin:5px 0;">OJMJAKON, SIBERIA</h2>
+            <div class="price">€ 2.450</div>
+            <p style="margin:0; font-size: 0.9rem; color: #666;">CLICCA PER I DETTAGLI</p>
+        </div>
+    </a>
+
+    <!-- SEZIONE INFORMAZIONI -->
+    <div id="info" class="content-area">
+        <div class="info-card">
+            <h3>🧥 Cosa portare</h3>
+            <p>Vestiti a strati (minimo 4) e stivali Valenki[cite: 1]. Niente creme viso all'acqua[cite: 1].</p>
+        </div>
+
+        <div class="info-card">
+            <h3>🏨 Hotel</h3>
+            <p><strong>Gostinica "Өйүмү"</strong> e <strong>Gostinica Zuzana</strong>: accoglienza russa nel ghiaccio[cite: 1].</p>
+        </div>
+
+        <div class="info-card">
+            <h3>🍽️ Cibo e Curiosità</h3>
+            <p>Si mangia <strong>Stroganina</strong> (pesce crudo gelato)[cite: 1]. Ricorda: le auto restano sempre accese o l'olio congela[cite: 1].</p>
+        </div>
+
+        <div class="info-card">
+            <h3>❄️ Perché noi?</h3>
+            <p>Next Stop Chaos gestisce l'imprevedibile. Ti portiamo al limite in totale sicurezza.</p>
+        </div>
+
+        <a href="https://www.google.com" class="final-btn">PRENOTA IL TUO BIGLIETTO</a>
+    </div>
+
+    <footer style="text-align: center; padding: 40px; opacity: 0.5;">www.nextstopchaos.com</footer>
+
+</body>
+</html>
